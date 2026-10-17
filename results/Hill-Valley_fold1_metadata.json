@@ -1,0 +1,19 @@
+{
+  "dataset": "Hill-Valley",
+  "data_sha256": "aef4c4a469398c999efffd26f90d043f2a244d99e63852bf366d276215e27dda",
+  "rows": 645,
+  "features": 100,
+  "folds_completed": 1,
+  "outer_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1"
+}

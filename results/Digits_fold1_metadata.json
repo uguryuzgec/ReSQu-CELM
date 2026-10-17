@@ -1,0 +1,19 @@
+{
+  "dataset": "Digits",
+  "data_sha256": "d5184e8cf6476c79e2cf1f8845e9ba96550927fc74f013c376ec45b4eb07d703",
+  "rows": 1797,
+  "features": 64,
+  "folds_completed": 1,
+  "outer_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1"
+}

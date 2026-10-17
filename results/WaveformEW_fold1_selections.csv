@@ -1,0 +1,2 @@
+dataset,fold,model,params,inner_weighted_f1,tune_seconds
+WaveformEW,1,ReSQu-CELM,"{""C"": 1e+100, ""L"": 200}",0.8526592935488043,1.162179599996307

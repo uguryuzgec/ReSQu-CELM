@@ -1,0 +1,19 @@
+{
+  "dataset": "BreastCancer",
+  "data_sha256": "bef99a25326296b87719f20eb342bb0f1b6afd41c6d67a4e0b02bca241143855",
+  "rows": 699,
+  "features": 9,
+  "folds_completed": 1,
+  "outer_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1"
+}

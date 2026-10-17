@@ -1,0 +1,2 @@
+dataset,fold,model,params,inner_weighted_f1,tune_seconds
+Digits,1,ReSQu-CELM,"{""C"": 1e+100, ""L"": 200}",0.9721757596799608,0.715558099996997

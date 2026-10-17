@@ -1,0 +1,2 @@
+dataset,fold,model,params,inner_weighted_f1,tune_seconds
+Madelon,1,ReSQu-CELM,"{""C"": 1000.0, ""L"": 48}",0.5802200872071485,0.758043900001212

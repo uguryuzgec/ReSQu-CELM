@@ -1,0 +1,19 @@
+{
+  "dataset": "WaveformEW",
+  "data_sha256": "98911aee4ec829536a9884ae8f523a73da3557857a9a2d86ccb95a959c66d1f7",
+  "rows": 5000,
+  "features": 40,
+  "folds_completed": 1,
+  "outer_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1"
+}
