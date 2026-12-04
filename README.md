@@ -1,96 +1,61 @@
-# ReSQu-CELM
+# ReSQu-CELM revision reproduction package
 
-Minimal, standalone Python code and the five primary datasets used for the
-ReSQu-CELM manuscript revision. This repository contains **ReSQu-CELM only**;
-comparison algorithms and the separate Ecoli protocol are not included.
+This directory extends the original five-dataset ReSQu-CELM release with the
+missing comparison, Ecoli, component-control, and Dry Bean experiment code.
+The archived October 2026 scripts were moved to relative paths without
+changing their model-selection or evaluation logic. These additional scripts
+have not yet been rerun as a complete package against all manuscript tables.
 
-## Contents
+## Install
 
-- `resqu_celm.py`: the four-strategy hidden-layer construction and output solver.
-- `run_experiments.py`: the manuscript's nested cross-validation for the five
-  primary datasets.
-- `data/`: the exact numeric, headerless CSV files used in the experiments.
-- `reference_results/`: the ReSQu-CELM rows from the completed revision run.
-- `verify_reference.py`: compare reproduced results with those reference rows.
-- `DATA.md`: dataset handling, hashes, and source notes.
-
-## Installation
-
-Python 3.12 was used for the revision run. In a terminal opened in this folder:
+Use Python 3.12 and install `requirements.txt`. The pinned NumPy, pandas,
+SciPy, and scikit-learn versions match the manuscript's recorded run.
+`intelelm/` contains the local IntelELM-based model code used in that run,
+including the ReSQu constructor. The source was derived from
+[IntelELM](https://github.com/thieu1995/IntelELM); see `LICENSE`.
 
 ```powershell
 py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-The experiment code uses NumPy, pandas, SciPy, and scikit-learn. The numerical
-versions used for the recorded results are listed in `requirements.txt`.
+Run commands from the repository root. The six headerless benchmark CSVs are
+in `data/`. BreastCancer's first column is a grouping ID, not a predictor.
 
-## Run
+## Experiment map
 
-One fold is a quick check:
+| Manuscript experiment | Command | Protocol |
+| --- | --- | --- |
+| Five primary datasets, ReSQu only | `python run_experiments.py --dataset all` | Nested 10×3 folds; five outer seeds |
+| Seven-model primary comparison | `python reproduction/benchmark.py --dataset WaveformEW` | Repeat for BreastCancer, Madelon, Hill-Valley, Digits |
+| Ecoli seven-model comparison | `python reproduction/benchmark.py --dataset Ecoli` | Five repetitions of stratified two-fold CV; fixed parameters |
+| CSELM, CMELM and adapted meta comparisons | `python reproduction/author_aligned_experiments.py --dataset WaveformEW --model CSELM` | Repeat per dataset/model; skip meta models on Ecoli |
+| MetaDELM/MetaMELM author-source comparison | `python reproduction/meta_author_baseline.py --dataset WaveformEW` | Primary datasets only; source commit in script |
+| Matched-pair and common-output controls | `python reproduction/controlled_2026_10_17/controlled.py --dataset WaveformEW` | Repeat five primary datasets, then use `--summarize` |
+| Alternative allocation and order controls | `python reproduction/extension_analysis.py --dataset WaveformEW` | Repeat five primary datasets, then use `--summarize` |
+| Dry Bean | `python reproduction/prepare_dry_bean.py` then `python reproduction/external_dry_bean.py` | Fixed parameters, stratified group five-fold CV |
 
-```powershell
-.venv\Scripts\python run_experiments.py --dataset WaveformEW --fold 1
-```
+`reproduction/ORIGINAL_PROTOCOL.md` records the frozen primary/Ecoli protocol.
+It mentions the original Windows path; in this release the data live under
+`data/`. The full model selections used by the component controls are included
+as `reproduction/*_selections.csv`. The five-dataset ReSQu reference rows are
+in `reference_results/` and can be checked with `verify_reference.py` after
+rerunning the standalone experiment.
+`close_baselines.py` retains the earlier paper-style comparison as an audit
+trail; the manuscript's later close-method table uses the MATLAB-aligned
+constructors in `author_aligned_experiments.py`.
 
-Run the complete five-dataset protocol:
+## Interpretation and scope
 
-```powershell
-.venv\Scripts\python run_experiments.py --dataset all
-```
+Primary nested results, Ecoli fixed-setting results, and Dry Bean fixed-setting
+results use different protocols and must be reported separately. The matched
+pair and common-output runs are diagnostics at ReSQu-selected hyperparameters,
+not independently tuned full-method rankings. The close CELM ports are
+independent reimplementations; `author_aligned_models.py` documents their
+MATLAB provenance. The meta source is pinned to commit `3184966` as recorded
+in `meta_author_baseline.py`. Fold-level Wilcoxon calculations are exploratory
+because cross-validation training sets overlap. Fit times depend on hardware.
 
-The complete run can take substantial time, especially on Madelon. Files are
-written to `results/`. Each dataset produces fold/seed scores, selected `L,C`
-values, seed-0 predictions, and metadata. `results/` is ignored by Git.
-
-Check reproduced values against the saved reference (excluding machine-dependent
-timings):
-
-```powershell
-.venv\Scripts\python verify_reference.py
-```
-
-## Experimental protocol
-
-- Five datasets: BreastCancer, Digits, Hill-Valley, Madelon, WaveformEW.
-- Outer evaluation: shuffled stratified 10-fold CV (`random_state=42`). For
-  BreastCancer, the first CSV column is a sample ID and folds are stratified
-  **and grouped by this ID**. It is never used as a feature.
-- Inner model selection: shuffled stratified 3-fold CV (`random_state=123`),
-  also grouped for BreastCancer. The criterion is Weighted-F1.
-- Search grid: hidden neurons `L` in `{48, 100, 200}` and `C` in
-  `{1000, 1e100}`. The stochastic inner fit uses seed `2026`. Ties choose the
-  first candidate in the listed grid.
-- Outer fits: seeds `0, 1, 2, 3, 4`. Feature scaling is fitted separately on
-  each training partition. No test-fold data enter tuning or scaling.
-- The model uses sigmoid activation, `random_order` strategy mode, four
-  cyclically interleaved strategy types, and `pinv(H, rcond=1/C)` for the
-  output weights. `C` is the pseudoinverse cutoff parameter in this code; it
-  is not also used in a separate ridge calculation.
-- The CSV score files include accuracy, weighted precision, weighted recall,
-  Weighted-F1, macro F1, and fit-only time. Timing is machine-dependent.
-
-The five primary datasets are the ones used in the manuscript's cross-dataset
-ranking and nested model selection. Ecoli has a rare class with only two
-samples and was evaluated separately with fixed settings; it is deliberately
-absent from this compact release.
-
-## Reproducibility note
-
-`reference_results/` contains the exact ReSQu-CELM score, selection, and
-prediction rows retained from the completed revision experiments. If package
-versions and thread settings match, predictions and metrics should agree.
-Fit and tuning times will depend on the computer. The random pair sampling,
-four strategy formulas, sigmoid, and output solver in `resqu_celm.py` are
-preserved from the local revision code. Its import of IntelELM's activation
-module was replaced by the identical sigmoid function, making the model
-standalone.
-
-## Code provenance and license
-
-The standalone model was extracted from the local IntelELM-based revision
-project. [IntelELM](https://github.com/thieu1995/IntelELM) provides the
-framework on which that project was built. Its GPL-3.0 license is included
-in `LICENSE`. The five CSVs were copied from the local IntelELM data directory;
-see `DATA.md` for hashes and handling.
+Before publishing, the authors should run each experiment on the intended
+machine, compare regenerated tables against the manuscript, and confirm the
+redistribution terms and attribution for third-party code and datasets.
