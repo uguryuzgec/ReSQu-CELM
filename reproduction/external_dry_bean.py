@@ -24,7 +24,8 @@ from sklearn.svm import SVC
 
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "external_data" / "dry_bean" / "Dry_Bean_Dataset.arff"
+DATA = ROOT.parent / "data" / "Dry_Bean_Dataset.arff"
+DATA_SHA256 = "b2a4a76a2aedfb8ed415adfc1bfc70b5f202cb00cb72e500766e364c14834014"
 OUT = ROOT / "external_results" / "dry_bean_scores.csv"
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 with redirect_stdout(StringIO()):
@@ -54,7 +55,9 @@ def make_model(name: str, seed: int):
 
 def main():
     if not DATA.exists():
-        raise FileNotFoundError("Run prepare_dry_bean.py first")
+        raise FileNotFoundError(f"Missing {DATA}; run prepare_dry_bean.py first")
+    if hashlib.sha256(DATA.read_bytes()).hexdigest() != DATA_SHA256:
+        raise ValueError("Dry Bean ARFF hash differs from the manuscript dataset")
     raw, _ = arff.loadarff(DATA)
     frame = pd.DataFrame(raw)
     X = frame.iloc[:, :-1].to_numpy(float)

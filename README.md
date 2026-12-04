@@ -33,7 +33,7 @@ in `data/`. BreastCancer's first column is a grouping ID, not a predictor.
 | MetaDELM/MetaMELM author-source comparison | `python reproduction/meta_author_baseline.py --dataset WaveformEW` | Primary datasets only; source commit in script |
 | Matched-pair and common-output controls | `python reproduction/controlled_2026_10_17/controlled.py --dataset WaveformEW` | Repeat five primary datasets, then use `--summarize` |
 | Alternative allocation and order controls | `python reproduction/extension_analysis.py --dataset WaveformEW` | Repeat five primary datasets, then use `--summarize` |
-| Dry Bean | `python reproduction/prepare_dry_bean.py` then `python reproduction/external_dry_bean.py` | Fixed parameters, stratified group five-fold CV |
+| Dry Bean | `python reproduction/external_dry_bean.py` | Fixed parameters, stratified group five-fold CV; ARFF is included in `data/` |
 
 `reproduction/ORIGINAL_PROTOCOL.md` records the frozen primary/Ecoli protocol.
 It mentions the original Windows path; in this release the data live under
@@ -41,6 +41,8 @@ It mentions the original Windows path; in this release the data live under
 as `reproduction/*_selections.csv`. The five-dataset ReSQu reference rows are
 in `reference_results/` and can be checked with `verify_reference.py` after
 rerunning the standalone experiment.
+`python reproduction/prepare_dry_bean.py` verifies the bundled Dry Bean file
+and can retrieve it again from UCI if it is missing.
 `close_baselines.py` retains the earlier paper-style comparison as an audit
 trail; the manuscript's later close-method table uses the MATLAB-aligned
 constructors in `author_aligned_experiments.py`.

@@ -25,3 +25,9 @@ The local `ecoli.csv` merges the original `im` and `imS` labels into seven
 classes. Its rarest class has two rows, so its repeated two-fold evaluation
 uses prespecified settings and is reported separately from the five nested
 cross-validation datasets.
+
+The separately evaluated `Dry_Bean_Dataset.arff` is the original UCI Dry Bean
+file (13,611 rows, 16 measured features, seven classes), SHA-256
+`b2a4a76a2aedfb8ed415adfc1bfc70b5f202cb00cb72e500766e364c14834014`.
+Source: [UCI Dry Bean dataset](https://archive.ics.uci.edu/dataset/602/dry%2Bbean),
+DOI `10.24432/C50S4B`, licensed CC BY 4.0. The ARFF was not modified.
