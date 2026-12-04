@@ -1,0 +1,71 @@
+dataset,fold,model,params,inner_weighted_f1,tune_seconds
+Ecoli,1,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,1,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,1,ELM,"{""L"": 100}",,0.0
+Ecoli,1,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,1,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,1,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,1,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,2,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,2,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,2,ELM,"{""L"": 100}",,0.0
+Ecoli,2,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,2,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,2,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,2,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,3,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,3,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,3,ELM,"{""L"": 100}",,0.0
+Ecoli,3,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,3,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,3,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,3,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,4,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,4,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,4,ELM,"{""L"": 100}",,0.0
+Ecoli,4,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,4,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,4,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,4,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,5,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,5,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,5,ELM,"{""L"": 100}",,0.0
+Ecoli,5,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,5,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,5,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,5,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,6,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,6,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,6,ELM,"{""L"": 100}",,0.0
+Ecoli,6,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,6,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,6,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,6,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,7,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,7,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,7,ELM,"{""L"": 100}",,0.0
+Ecoli,7,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,7,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,7,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,7,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,8,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,8,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,8,ELM,"{""L"": 100}",,0.0
+Ecoli,8,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,8,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,8,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,8,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,9,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,9,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,9,ELM,"{""L"": 100}",,0.0
+Ecoli,9,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,9,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,9,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,9,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,10,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,10,CDELM,"{""C"": 1000.0, ""L"": 100}",,0.0
+Ecoli,10,ELM,"{""L"": 100}",,0.0
+Ecoli,10,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",,0.0
+Ecoli,10,MLP,"{""L"": 100, ""alpha"": 0.0001}",,0.0
+Ecoli,10,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0
+Ecoli,10,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",,0.0

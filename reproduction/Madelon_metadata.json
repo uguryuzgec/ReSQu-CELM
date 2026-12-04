@@ -1,0 +1,18 @@
+{
+  "dataset": "Madelon",
+  "csv_path": "D:\\IntelELM\\intelelm\\data\\cls\\Madelon.csv",
+  "csv_sha256": "da9d9ebffb1f2e4a1e6dd9ff635098274aaea7b76821e6869dda8caf70d2370e",
+  "n_rows": 2600,
+  "n_features": 500,
+  "n_groups": null,
+  "class_counts": {
+    "0": 1300,
+    "1": 1300
+  },
+  "outer_folds": 10,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+}

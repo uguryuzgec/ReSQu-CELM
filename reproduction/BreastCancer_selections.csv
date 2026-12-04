@@ -1,0 +1,71 @@
+dataset,fold,model,params,inner_weighted_f1,tune_seconds
+BreastCancer,1,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",0.9714980211947428,0.2602150000166148
+BreastCancer,1,CDELM,"{""C"": 1e+100, ""L"": 48}",0.9682529585950101,0.13662769994698465
+BreastCancer,1,ELM,"{""L"": 48}",0.963321185376334,0.0683502999600023
+BreastCancer,1,SVM,"{""C"": 1.0, ""gamma"": 0.1}",0.9697985159937241,0.08063049986958504
+BreastCancer,1,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9697985159937241,4.451726900180802
+BreastCancer,1,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9601798397779157,0.06688049994409084
+BreastCancer,1,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9730606145643647,1.918788499897346
+BreastCancer,2,ReSQu-CELM,"{""C"": 1000.0, ""L"": 48}",0.9682321444393017,0.2682197999674827
+BreastCancer,2,CDELM,"{""C"": 1e+100, ""L"": 48}",0.968180039035882,0.1465706001035869
+BreastCancer,2,ELM,"{""L"": 100}",0.9633841234372454,0.08338130009360611
+BreastCancer,2,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",0.9698780908511436,0.08602139982394874
+BreastCancer,2,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9682703015845523,4.855337700108066
+BreastCancer,2,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9332716094915491,0.031141499988734722
+BreastCancer,2,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9667411466221852,1.4897541999816895
+BreastCancer,3,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",0.965177987167613,0.24543360015377402
+BreastCancer,3,CDELM,"{""C"": 1e+100, ""L"": 48}",0.9634579195346289,0.14117400022223592
+BreastCancer,3,ELM,"{""L"": 48}",0.9570189804851738,0.07354569993913174
+BreastCancer,3,SVM,"{""C"": 0.1, ""gamma"": ""scale""}",0.9667830092834139,0.0811536000110209
+BreastCancer,3,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9667048413859297,4.673211100045592
+BreastCancer,3,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9444202800799509,0.03096590004861355
+BreastCancer,3,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9635806236749026,1.4808416001033038
+BreastCancer,4,ReSQu-CELM,"{""C"": 1000.0, ""L"": 100}",0.9683463690013396,0.2544257000554353
+BreastCancer,4,CDELM,"{""C"": 1e+100, ""L"": 100}",0.9681950020105189,0.13554890011437237
+BreastCancer,4,ELM,"{""L"": 48}",0.9587209238884303,0.06782640004530549
+BreastCancer,4,SVM,"{""C"": 0.1, ""gamma"": ""scale""}",0.9667720046683547,0.08330070017836988
+BreastCancer,4,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9698430887461164,4.676149699836969
+BreastCancer,4,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9462305174667422,0.031498400028795004
+BreastCancer,4,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9667047444908365,1.4745145000051707
+BreastCancer,5,ReSQu-CELM,"{""C"": 1000.0, ""L"": 48}",0.9698412040765744,0.25435180007480085
+BreastCancer,5,CDELM,"{""C"": 1000.0, ""L"": 48}",0.9666279738103052,0.1360413001384586
+BreastCancer,5,ELM,"{""L"": 48}",0.9569232310903963,0.06864800001494586
+BreastCancer,5,SVM,"{""C"": 1.0, ""gamma"": 0.1}",0.9698412040765744,0.08083999995142221
+BreastCancer,5,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9666064826419163,5.101556699955836
+BreastCancer,5,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9442851788340993,0.03131849993951619
+BreastCancer,5,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9602066590422272,1.4962661999743432
+BreastCancer,6,ReSQu-CELM,"{""C"": 1000.0, ""L"": 200}",0.9683449585438216,0.2530916999094188
+BreastCancer,6,CDELM,"{""C"": 1000.0, ""L"": 200}",0.9682496598861629,0.13377840002067387
+BreastCancer,6,ELM,"{""L"": 48}",0.9523797187646438,0.06741370004601777
+BreastCancer,6,SVM,"{""C"": 1.0, ""gamma"": 0.1}",0.9698493224605832,0.0812166000250727
+BreastCancer,6,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9682496598861629,4.520087399985641
+BreastCancer,6,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9360328987627979,0.031554299872368574
+BreastCancer,6,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9682736412597214,1.5165405001025647
+BreastCancer,7,ReSQu-CELM,"{""C"": 1000.0, ""L"": 200}",0.9682572292389678,0.25314799998886883
+BreastCancer,7,CDELM,"{""C"": 1000.0, ""L"": 200}",0.9665665853121954,0.1313549999613315
+BreastCancer,7,ELM,"{""L"": 48}",0.9551926006034416,0.06752839987166226
+BreastCancer,7,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",0.9667426488748196,0.083454699954018
+BreastCancer,7,MLP,"{""L"": 100, ""alpha"": 0.0001}",0.9681940659163955,4.44914639997296
+BreastCancer,7,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9411090227105635,0.033631799975410104
+BreastCancer,7,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9714220537273217,1.484158500097692
+BreastCancer,8,ReSQu-CELM,"{""C"": 1000.0, ""L"": 200}",0.9714748474510216,0.2504949998110533
+BreastCancer,8,CDELM,"{""C"": 1e+100, ""L"": 48}",0.9682076295230503,0.13680309988558292
+BreastCancer,8,ELM,"{""L"": 48}",0.9553487861592287,0.06960189994424582
+BreastCancer,8,SVM,"{""C"": 1.0, ""gamma"": 0.1}",0.9714245084157663,0.08099579997360706
+BreastCancer,8,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9698718171532262,4.688343899790198
+BreastCancer,8,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9426139046137697,0.031951599987223744
+BreastCancer,8,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9666621122066111,1.493965000147
+BreastCancer,9,ReSQu-CELM,"{""C"": 1e+100, ""L"": 48}",0.9762693176337942,0.26120770000852644
+BreastCancer,9,CDELM,"{""C"": 1000.0, ""L"": 48}",0.9730042806930758,0.1340801001060754
+BreastCancer,9,ELM,"{""L"": 48}",0.9602136716938502,0.07138020009733737
+BreastCancer,9,SVM,"{""C"": 1.0, ""gamma"": ""scale""}",0.9746687160579796,0.08672889997251332
+BreastCancer,9,MLP,"{""L"": 50, ""alpha"": 0.01}",0.9762000704214188,4.863555199932307
+BreastCancer,9,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9444280400319175,0.034049800131469965
+BreastCancer,9,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.973060786778051,1.499334700172767
+BreastCancer,10,ReSQu-CELM,"{""C"": 1000.0, ""L"": 48}",0.9634515437179552,0.26923910016193986
+BreastCancer,10,CDELM,"{""C"": 1e+100, ""L"": 48}",0.963224080035546,0.13648719992488623
+BreastCancer,10,ELM,"{""L"": 48}",0.9552416352428789,0.07362130004912615
+BreastCancer,10,SVM,"{""C"": 0.1, ""gamma"": ""scale""}",0.9651557421487134,0.09480630001053214
+BreastCancer,10,MLP,"{""L"": 50, ""alpha"": 0.0001}",0.9618230175384642,4.829306600149721
+BreastCancer,10,Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9396352688990279,0.032921499805524945
+BreastCancer,10,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.9586481181007676,1.5281847000587732

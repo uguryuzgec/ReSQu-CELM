@@ -1,0 +1,26 @@
+{
+  "dataset": "Digits",
+  "csv_path": "D:\\IntelELM\\intelelm\\data\\cls\\Digits.csv",
+  "csv_sha256": "d5184e8cf6476c79e2cf1f8845e9ba96550927fc74f013c376ec45b4eb07d703",
+  "n_rows": 1797,
+  "n_features": 64,
+  "n_groups": null,
+  "class_counts": {
+    "0": 178,
+    "1": 182,
+    "2": 177,
+    "3": 183,
+    "4": 181,
+    "5": 182,
+    "6": 181,
+    "7": 179,
+    "8": 174,
+    "9": 180
+  },
+  "outer_folds": 10,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+}
