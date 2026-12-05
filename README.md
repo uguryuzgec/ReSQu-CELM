@@ -32,6 +32,7 @@ in `data/`. BreastCancer's first column is a grouping ID, not a predictor.
 | CSELM, CMELM and adapted meta comparisons | `python reproduction/author_aligned_experiments.py --dataset WaveformEW --model CSELM` | Repeat per dataset/model; skip meta models on Ecoli |
 | MetaDELM/MetaMELM author-source comparison | `python reproduction/meta_author_baseline.py --dataset WaveformEW` | Primary datasets only; source commit in script |
 | Matched-pair and common-output controls | `python reproduction/controlled_2026_10_17/controlled.py --dataset WaveformEW` | Repeat five primary datasets, then use `--summarize` |
+| Post hoc best-single comparison | `node reproduction/posthoc_best_single_check.mjs` | Reads archived ablation and matched-pair CSVs; no Python packages needed |
 | Alternative allocation and order controls | `python reproduction/extension_analysis.py --dataset WaveformEW` | Repeat five primary datasets, then use `--summarize` |
 | Dry Bean | `python reproduction/external_dry_bean.py` | Fixed parameters, stratified group five-fold CV; ARFF is included in `data/` |
 
