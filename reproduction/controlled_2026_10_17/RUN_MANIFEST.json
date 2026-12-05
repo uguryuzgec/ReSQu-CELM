@@ -1,0 +1,60 @@
+{
+  "protocol": "Frozen primary outer folds and selected ReSQu L,C; five outer seeds",
+  "datasets": [
+    "WaveformEW",
+    "BreastCancer",
+    "Madelon",
+    "Hill-Valley",
+    "Digits"
+  ],
+  "records": {
+    "matched_pairs": 1500,
+    "common_output": 1250,
+    "matched_pairs_posthoc_fixed_C1000": 1500
+  },
+  "baseline_max_weighted_f1_absolute_difference": {
+    "WaveformEW": 0.0,
+    "BreastCancer": 0.0,
+    "Madelon": 0.0,
+    "Hill-Valley": 0.0,
+    "Digits": 0.0
+  },
+  "selected_C_fold_counts": {
+    "WaveformEW": {
+      "1e+100": 8,
+      "1000.0": 2
+    },
+    "BreastCancer": {
+      "1000.0": 9,
+      "1e+100": 1
+    },
+    "Madelon": {
+      "1000.0": 8,
+      "1e+100": 2
+    },
+    "Hill-Valley": {
+      "1e+100": 10
+    },
+    "Digits": {
+      "1e+100": 10
+    }
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "code_sha256": {
+    "controlled.py": "92d18f0e0294c86511fc7d1bc86fe849a156f2f9d4660086cafa1a861427b050",
+    "author_aligned_models.py": "c871b5c693a7706ff4c7d7ed19575b299d1addad5111be89eb5cefb91a968091",
+    "fixed_c_sensitivity.py": "7d06cfbef05113d7681bd8b187ee8c433f6a05503eb9c61bdf6f1e9393c9d049",
+    "validate.py": "d0aeb1486886b2f7a54b18bf2c60d2a610e666d32def96b7b609e1cb3ffd7916"
+  },
+  "dataset_sha256": {
+    "WaveformEW": "98911aee4ec829536a9884ae8f523a73da3557857a9a2d86ccb95a959c66d1f7",
+    "BreastCancer": "bef99a25326296b87719f20eb342bb0f1b6afd41c6d67a4e0b02bca241143855",
+    "Madelon": "da9d9ebffb1f2e4a1e6dd9ff635098274aaea7b76821e6869dda8caf70d2370e",
+    "Hill-Valley": "aef4c4a469398c999efffd26f90d043f2a244d99e63852bf366d276215e27dda",
+    "Digits": "d5184e8cf6476c79e2cf1f8845e9ba96550927fc74f013c376ec45b4eb07d703"
+  }
+}

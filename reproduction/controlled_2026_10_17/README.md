@@ -1,6 +1,8 @@
 # Reviewer component controls (17 October 2026)
 
-All code and generated records for this run stay on `D:\IntelELM`.
+The scripts and archived fold/seed CSV records are in this directory. The
+original run used `D:\IntelELM`; paths in the archived manifest record that
+machine and are not required to read the bundled results.
 
 The primary nested experiment remains frozen. The new controls reuse its outer
 folds and its fold-selected ReSQu-CELM `L,C`, so they do not use outer test
